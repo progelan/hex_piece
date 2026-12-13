@@ -1,0 +1,21 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src",
+        "/usr/include"
+    ],
+    "C_Cpp.default.compilerArgs": [
+        "-std=c11",
+        "-Isrc",
+        "-lraylib",
+        "-lGL",
+        "-lm",
+        "-lpthread",
+        "-ldl",
+        "-lrt",
+        "-lX11"
+    ],
+    "files.exclude": {
+        "build": true
+    },
+    "C_Cpp.default.cStandard": "c11"
+}
